@@ -19,3 +19,5 @@
 
 ## XueYuan Yan
 - [Neo4j Learning](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/NEO4J-Learning)
+
+- [SPARQL Learning](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning)
