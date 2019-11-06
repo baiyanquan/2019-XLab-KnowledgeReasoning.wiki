@@ -19,4 +19,4 @@
 - [jena Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/jena-Learning-Report-doubleZ)
 - [Fuseki Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
 - [Maven Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
-- [From AI to KG Learning Report](
+- [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
