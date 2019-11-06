@@ -20,3 +20,14 @@
 - [Fuseki Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
 - [Maven Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
 - [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
+
+## XueYuan Yan
+- [KnowledgeGraph Concept Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeGraph-Concept-Learning)
+- [KnowledgeRepresentation and modeling Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-representation-and-modeling-Learning)
+- [KnowledgeStore Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeStore-Learning)
+- [KnowledgeReasoning Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeReasoning-Learning)
+- [Springboot Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Springboot-Learning)
+- [Neo4j Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/NEO4J-Learning)
+- [SPARQL Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning)
+- [Prolog/Datalog Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Prolog-&-Datalog-Learning)
+
