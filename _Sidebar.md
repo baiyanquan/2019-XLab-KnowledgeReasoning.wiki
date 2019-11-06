@@ -1,6 +1,6 @@
 # HomePage
 
-- [Home](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki)# Project Document
+- [Home](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki)
 
 # Project Document
 
