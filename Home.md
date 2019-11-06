@@ -1,11 +1,11 @@
-## Project Document
+# Project Document
 
 - [Metadata Layer Construction](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Metadata-Layer-Construction)
 - [Resource Description Framework Comparison](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Resource-Description-Framework-Comparison)
 
-## Learning Report
+# Learning Report
 
-### Zhe Zhang
+## Zhe Zhang
 
 - [Knowledge Graph Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-Graph-Learning-Report-doubleZ)
 - [SpringBoot connects to Neo4j](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-connects-to-Neo4j-doubleZ)
