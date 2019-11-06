@@ -16,3 +16,6 @@
 - [Fuseki Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
 - [Maven Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
 - [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
+
+## XueYuan Yan
+- [Neo4j Learning](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/NEO4J-Learning)
