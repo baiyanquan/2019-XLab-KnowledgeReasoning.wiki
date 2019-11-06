@@ -1,6 +1,6 @@
 # HomePage
 
-- [Home](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki)
+- [Home](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki)# Project Document
 
 # Project Document
 
@@ -11,12 +11,12 @@
 
 ## Zhe Zhang
 
-- [Knowledge Graph Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-Graph-Learning-Report-doubleZ)
+- [Knowledge Graph Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-Graph-Learning-Report-doubleZ)
 - [SpringBoot connects to Neo4j](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-connects-to-Neo4j-doubleZ)
-- [neo4j Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/neo4j-Learning-Report-doubleZ)
-- [SPARQL Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning-Report-doubleZ)
-- [SpringBoot Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-Learning-Report-doubleZ)
-- [jena Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/jena-Learning-Report-doubleZ)
-- [Fuseki Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
-- [Maven Learning Repor](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
+- [neo4j Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/neo4j-Learning-Report-doubleZ)
+- [SPARQL Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning-Report-doubleZ)
+- [SpringBoot Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-Learning-Report-doubleZ)
+- [jena Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/jena-Learning-Report-doubleZ)
+- [Fuseki Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
+- [Maven Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
 - [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
