@@ -19,6 +19,7 @@
 
 ## XueYuan Yan
 - [KnowledgeGraph Concept Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeGraph-Concept-Learning)
+- [KnowledgeStore Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeStore-Learning)
 - [Neo4j Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/NEO4J-Learning)
 - [SPARQL Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning)
 - [Prolog/Datalog Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Prolog-&-Datalog-Learning)
