@@ -1,6 +1,17 @@
 # Translating Embeddings for Modeling Multi-relational Data 论文阅读
 
-[TOC]
+Table of Contents
+=================
+
+   * [Translating Embeddings for Modeling Multi-relational Data 论文阅读](#translating-embeddings-for-modeling-multi-relational-data-论文阅读)
+      * [Abstract](#abstract)
+      * [1. Introduction](#1-introduction)
+         * [Multi-relational data](#multi-relational-data)
+         * [Relationships as translations in the embedding space](#relationships-as-translations-in-the-embedding-space)
+      * [2. Translation-based model](#2-translation-based-model)
+      * [3. Related work](#3-related-work)
+      * [4. Experiments](#4-experiments)
+      * [5. Conclusion](#5-conclusion)
 
 ------
 
