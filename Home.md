@@ -1,6 +1,6 @@
 # Project Document
 
-- [Metadata Layer Construction](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Metadata-Layer-Construction)
+- [Metadata Layer Construction](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/TransE-Paper-Reading-Report-doubleZ)
 - [Resource Description Framework Comparison](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Resource-Description-Framework-Comparison)
 
 # Learning Report
