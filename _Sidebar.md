@@ -11,6 +11,7 @@
 
 ## Zhe Zhang
 
+- [TransE Paper Reading Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/TransE-Paper-Reading-Report-doubleZ)
 - [Knowledge Graph Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-Graph-Learning-Report-doubleZ)
 - [SpringBoot connects to Neo4j](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-connects-to-Neo4j-doubleZ)
 - [neo4j Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/neo4j-Learning-Report-doubleZ)
