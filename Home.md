@@ -28,4 +28,4 @@
 - [SPARQL Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SPARQL-Learning)
 - [Prolog/Datalog Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Prolog-&-Datalog-Learning)
 - [TransE Paper Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/TransE-Paper-Learning)
-- [Knowledge Reasoning Over Knowledge Graph Reading Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge Reasoning Over Knowledge Graph Reading Report)
+- [KnowledgeReasoning Over KnowledgeGraph Reading Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Knowledge-Reasoning-Over-Knowledge-Graph)
