@@ -20,8 +20,9 @@
 - [jena Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/jena-Learning-Report-doubleZ)
 - [Fuseki Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
 - [Maven Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
-[Jython Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Jython-Learning-Report-doubleZ)
-- [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
+- [Jython Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Jython-Learning-Report-doubleZ)
+- [From AI to KG Reading Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
+- [Research Progress of Knowledge Reasoning for Knowledge Mapping Reading Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Research-Progress-of-Knowledge-Reasoning-for-Knowledge-Mapping-Reading-Report)
 
 ## XueYuan Yan
 - [KnowledgeGraph Concept Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/KnowledgeGraph-Concept-Learning)
