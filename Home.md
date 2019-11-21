@@ -15,6 +15,7 @@
 - [SpringBoot Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/SpringBoot-Learning-Report-doubleZ)
 - [jena Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/jena-Learning-Report-doubleZ)
 - [Fuseki Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Fuseki-Learning-Report-doubleZ)
+[Jython Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Jython-Learning-Report-doubleZ)
 - [Maven Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/Maven-Learning-Report-doubleZ)
 - [From AI to KG Learning Report](https://github.com/baiyanquan/2019-XLab-KnowledgeReasoning/wiki/From-AI-to-KG-Learning-Report-doubleZ)
 
